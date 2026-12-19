@@ -50,7 +50,7 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## Appendix A. Feedback to Anthropic
 
-*Draft for version 1.*
+*Submitted to Anthropic on 19 December 2026 regarding version 1 (17 December 2026).*
 
 > About Claude Conjectures #60
 >
@@ -70,3 +70,4 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 - **19 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261219082149/https://github.com/KitaKen1/note-claude-conjectures-60-figure-4)).
 - **19 December 2026** — Archived Anthropic’s [Genome Gazing #60](https://conjectures.claude.com/genome-gazing/60) to preserve the wording of the Figure 4 caption and the Limitations paragraph ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261219082239/https://conjectures.claude.com/genome-gazing/60)).
+- **19 December 2026** — Submitted [feedback](#appendix-a-feedback-to-anthropic) to Anthropic on [Genome Gazing #60](https://conjectures.claude.com/genome-gazing/60).
