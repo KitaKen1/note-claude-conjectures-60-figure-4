@@ -58,8 +58,15 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 >
 > The Figure 4 caption reports that the lost haplotype persisted in 2 of 16 regions in the main test, while the Limitations paragraph directly below reports 1 of 16.
 >
-> This discrepancy does not appear to affect the conclusion that separate inheritance remains possible. I suggest checking the count against the original results and correcting the figure caption or the Limitations paragraph as needed.
+> This discrepancy does not appear to affect the conclusion that separate inheritance remains possible.
+>
+> It may be worth checking the original results and updating the caption or the Limitations paragraph so that both report the correct count.
+>
+> I’ve posted a more detailed explanation in the repository below.
+>
+> GitHub: https://github.com/KitaKen1/note-claude-conjectures-60-figure-4
 
 ## History of this repository
 
-- **19 December 2026** — Prepared the initial note on the two counts in [Figure 4](https://conjectures.claude.com/genome-gazing/60#b-ev-lines).
+- **19 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261219082149/https://github.com/KitaKen1/note-claude-conjectures-60-figure-4)).
+- **19 December 2026** — Archived Anthropic’s [Genome Gazing #60](https://conjectures.claude.com/genome-gazing/60) to preserve the wording of the Figure 4 caption and the Limitations paragraph ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261219082239/https://conjectures.claude.com/genome-gazing/60)).
